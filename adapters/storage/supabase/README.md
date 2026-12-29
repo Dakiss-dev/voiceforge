@@ -17,6 +17,8 @@ Supabase is the reference storage-provider adapter. Persists calls, transcripts,
 
 See `templates/supabase/migrations/0001_calls_schema.sql` for the canonical schema. Run it via `scripts/setup-supabase.mjs` during init.
 
+The schema turns on Row Level Security and gives access only to `service_role`. Keep it that way: the tables hold phone numbers and transcripts.
+
 ## Required environment
 
 - `SUPABASE_URL`
