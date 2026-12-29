@@ -35,7 +35,7 @@
 
 ## Supabase writes failing
 
-- `permission denied`: using the wrong key. Swap to `service_role`.
+- `permission denied`: the Worker is using the public key (swap to `service_role`), or the tables have no grant for `service_role`. Run the SQL from `templates/supabase/migrations/0001_calls_schema.sql` again. Don't grant access to `anon`.
 - `relation does not exist`: schema migration didn't run. Run the SQL from `templates/supabase/migrations/0001_calls_schema.sql`.
 - `connection timeout`: Supabase project paused (free tier after 7 days inactive). Reactivate.
 
